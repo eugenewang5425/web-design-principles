@@ -1,9 +1,8 @@
-# Practical Web Design Principles ・ 网页设计原则实用汇总
+# 网页设计原则与案例库
 
-> A curated, **actionable** collection of web design principles — layout, typography, color,
-> motion, accessibility, design tokens — plus the new generation of **AI-agent design skills**,
-> our own **31-principle system**, and a **10,000-case anonymized bug bank** with a live search UI.
-> 精选可落地的网页设计原则与资源：从经典指南到 AI 时代的 Agent 设计技能，再到自建原则体系与真实 bug 案例库。
+围绕页面布局、字体排版、配色、动效与无障碍设计，整理了 31 条设计原则，并将每条原则与实际项目中的界面问题、复现环境和修复方法关联。案例库支持按问题表现、设计原则和运行环境检索。
+
+*Practical Web Design Principles pairs 31 design guidelines with searchable examples of interface bugs and their fixes.*
 
 <p align="center">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" />
@@ -14,21 +13,7 @@
 
 ---
 
-## TL;DR
-
-**Why this list / 为什么有这份列表**
-Most "web design" lists are encyclopedic; this one is **practical-first**. Every entry answers:
-"读完能不能立刻用到我的页面上？"（每条都标注 ★ 星数与其真正的用途。）
-And it goes further than a list: we distilled everything into our own principle system and a
-real-world bug case bank — **apply the principles, then search how real projects broke them**
-（原则告诉你"该怎样"，案例库告诉你"实际怎么坏的、在什么环境下坏的"）.
-
-**Best for / 适合谁**
-- Frontend devs building hand-rolled pages (zero-framework) — 手写页面的前端开发者
-- AI-agent 时代的工作流：把原则变成 *skills* 交给 Claude Code / Cursor / Copilot
-- Debugging: search 10,000 anonymized cases by symptom/environment — 按 bug 症状与环境搜同类案例
-
----
+[🔍 检索案例](https://eugenewang5425.github.io/web-design-principles/)　·　[设计原则速查](principles/PURE.md)　·　[代码示例与案例分析](principles/WITH-CASES.md)
 
 ## 📑 Contents / 目录
 
