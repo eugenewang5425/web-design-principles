@@ -13,7 +13,7 @@
 
 ---
 
-[🔍 检索案例](https://eugenewang5425.github.io/web-design-principles/)　·　[设计原则速查](principles/PURE.md)　·　[代码示例与案例分析](principles/WITH-CASES.md)
+[🔍 检索案例](https://eugenewang5425.github.io/web-design-principles/) · [原则速查](principles/PURE.md) · [案例分析](principles/WITH-CASES.md)
 
 ## 📑 Contents / 目录
 
